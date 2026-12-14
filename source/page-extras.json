@@ -1,0 +1,78 @@
+{
+  "_note": "Per-page FAQ (rendered on the page and as FAQPage schema) and related internal links. Use only facts already confirmed on the site.",
+  "/about": {
+    "faq_title": "About Ascovita, answered.",
+    "faqs": [
+      ["Who founded Ascovita Healthcare?", "Ascovita Healthcare is led by Amit Dantani (Founder), who leads R&D, production and quality, and Aamin Ghachivahora (Co-Founder & CEO), who leads brand development, websites, e-commerce and marketing."],
+      ["Where is Ascovita Healthcare based?", "Ascovita Healthcare is based near Rajshivalay Cinema, Anand, Gujarat 388001, India. Formulation, manufacturing and packaging are coordinated from Anand."],
+      ["What does Ascovita Healthcare make?", "Ascovita manufactures nutraceuticals and food supplements in effervescent tablet, tablet, capsule, softgel, powder and sachet formats for its own brands, private-label clients, distributors and international buyers."],
+      ["Which brands belong to Ascovita?", "Ozylix is Ascovita’s own consumer wellness brand. Ascofizz is a demonstration storefront that shows Ascovita’s brand launch, website and e-commerce services."]
+    ],
+    "related": [["/services/", "Manufacturing services", "Private label, contract manufacturing, formulation and packaging."], ["/quality/", "Quality & documentation", "What to review before production."], ["/contact/", "Talk to the founders", "Share your brief with Amit or Aamin."]]
+  },
+  "/services": {
+    "faq_title": "Manufacturing questions, answered.",
+    "faqs": [
+      ["What is the difference between private label and white label manufacturing?", "Private label means launching your brand on Ascovita’s ready formulations, with production, quality control, packaging and labelling handled for you. White label means taking an existing Ascovita product range as-is under your own name, which is usually the fastest route to market."],
+      ["Can Ascovita manufacture my own formulation?", "Yes. With contract manufacturing, Ascovita manufactures to your specification in effervescent, tablet, capsule, softgel, powder and sachet formats, with batch documentation and a certificate of analysis."],
+      ["What is the minimum order quantity (MOQ) for private label?", "Selected products start from 500 units per SKU. The final MOQ depends on the formulation, format and packaging and is confirmed in your quotation."],
+      ["Which packaging formats are available?", "Options include Alu-Alu blisters, strip packs, capsule bottles and blisters, sachets, moisture-barrier effervescent tubes, HDPE/PET bottles and gift-ready look packs. The team recommends the right pack for your product."],
+      ["Do you help with label design and artwork?", "Yes. Ascovita supports label design, FSSAI-compliant artwork, QR codes and barcodes, and dispatch-ready carton packing."],
+      ["How quickly will I receive a quotation?", "Once your brief is clear, Ascovita aims to share a quotation within 48 hours."]
+    ],
+    "related": [["/b2b/", "Products & catalogue", "Real Ascovita products available for private label."], ["/quality/", "Quality & documentation", "Licences, specifications, testing and pack approval."], ["/contact/?recipient=amit", "Request a manufacturing quote", "Send your brief to Amit."]]
+  },
+  "/b2b": {
+    "faq_title": "B2B buying, answered.",
+    "faqs": [
+      ["Can I sell Ascovita products under my own brand?", "Yes. Products in the Ascovita range can be manufactured under your own brand, with selected products available from 500 units per SKU. Specifications and MOQ are confirmed in your quotation."],
+      ["How do I get the product catalogue?", "Request the company brochure or product literature on WhatsApp or by email, or send a brief through the enquiry form. The team shares the relevant catalogue for your category."],
+      ["Do you supply distributors, pharmacies and clinics?", "Yes. Pharmacies, clinics, hospital chains, distributors and online retailers can source products at wholesale pricing with dedicated account support."],
+      ["Is there a franchise programme?", "Yes, the franchise programme is open pan-India. Territory, pricing and margin terms depend on the region and are agreed in writing."]
+    ],
+    "related": [["/services/", "Manufacturing services", "Private label, contract manufacturing and packaging."], ["/global-export/", "International supply", "Export-ready manufacturing and documentation."], ["/contact/?format=Catalogue", "Request the catalogue", "Tell us your category and market."]]
+  },
+  "/global-export": {
+    "faq_title": "International supply, answered.",
+    "faqs": [
+      ["Does Ascovita export nutraceuticals outside India?", "Yes. Ascovita works with international brands, distributors and buyers on finished products, private-label lines and contract batches manufactured in Anand, Gujarat, India."],
+      ["What documentation comes with an export order?", "Each batch carries a certificate of analysis and lot traceability. Invoice and export papers are prepared for shipment, and destination-market requirements are reviewed for each project."],
+      ["Can labels be adapted for my country?", "Yes. Private-label products can be adapted to your market’s labelling requirements. Share the destination market early so requirements are reviewed before production."],
+      ["How does the export process work?", "Share your market, products and volumes; receive a formulation and pricing proposal; agree labelling and documentation; approve samples; then production, documentation and coordinated shipping follow."]
+    ],
+    "related": [["/b2b/", "Products & catalogue", "See the range available for international partners."], ["/quality/", "Quality & documentation", "What to review before you order."], ["/contact/?format=International%20supply", "Start an international enquiry", "Share your market and volumes."]]
+  },
+  "/studio": {
+    "faq_title": "Brand launch, answered.",
+    "faqs": [
+      ["What does Ascovita’s brand launch service include?", "Market research, product selection and formulation, brand identity and packaging design, legal and FSSAI compliance support, manufacturing, website and e-commerce, marketing and launch across retail, D2C or marketplace channels."],
+      ["Can Ascovita build my e-commerce website?", "Yes. Ascovita’s web team builds brand storefronts with payments, delivery integrations and marketplace onboarding. Ascofizz is a working demo of this service."],
+      ["Do you have an example of a brand you launched?", "Ozylix is Ascovita’s own wellness brand, researched, designed, manufactured, packaged and marketed by the Ascovita team, and it is live at ozylix.com."],
+      ["Who should I contact about launching a brand?", "Contact Aamin Ghachivahora, Co-Founder & CEO, for brand launch, websites, e-commerce and marketing on WhatsApp at +91 72658 84137 or email ascovitaa@gmail.com."]
+    ],
+    "related": [["/brands/", "Our brands", "Ozylix and the Ascofizz demo storefront."], ["/services/", "Manufacturing services", "Formulation, production and packaging."], ["/contact/?recipient=aamin", "Plan your brand launch", "Send your idea to Aamin."]]
+  },
+  "/contact": {
+    "faq_title": "Before you get in touch.",
+    "faqs": [
+      ["Who should I contact at Ascovita?", "Contact Amit Dantani (+91 98985 82650, ascovitahealthcare@gmail.com) for product development and manufacturing, or Aamin Ghachivahora (+91 72658 84137, ascovitaa@gmail.com) for brand launch and business enquiries."],
+      ["What are Ascovita’s working hours?", "Monday to Saturday, 9:30 AM to 6:30 PM IST. The team speaks English, Hindi and Gujarati."],
+      ["What should I include in my enquiry?", "Share the product or ingredients, format, approximate quantity, pack size and target market. If you are starting with an idea, describe it and the team will help define the brief."],
+      ["How does the enquiry form work?", "The form prepares your message in WhatsApp for the person you select. You review it and send it yourself. Your details are not stored on this website."]
+    ],
+    "related": [["/services/", "Manufacturing services", "See what we manufacture."], ["/b2b/", "Products & catalogue", "Browse the current range."], ["/quality/", "Quality & documentation", "Prepare your procurement checklist."]]
+  },
+  "/quality": {
+    "faq_title": "Quality questions, answered.",
+    "faqs": [
+      ["Is Ascovita FSSAI licensed and WHO-GMP compliant?", "Ascovita’s manufacturing profile includes FSSAI licensing and WHO-GMP compliant operations. For procurement, request the current applicable documents and confirm their scope for your product."],
+      ["Do you provide a certificate of analysis?", "Yes. A certificate of analysis is issued against the agreed specification for each batch, with retained samples and lot traceability."],
+      ["What should I review before production?", "Review the applicable licences and their scope, the agreed product specification, testing and batch records, and the label artwork and finished-pack specification."]
+    ],
+    "related": [["/services/", "Manufacturing services", "Private label and contract manufacturing."], ["/about/", "About Ascovita", "The team and facility in Anand."], ["/contact/?recipient=amit", "Ask for documents", "Request the applicable documentation."]]
+  },
+  "/brands": {
+    "faqs": [],
+    "related": [["/studio/", "Brand launch services", "How we build brands like Ozylix."], ["/services/", "Manufacturing services", "Make your own product range."], ["/contact/?recipient=aamin", "Discuss your brand", "Talk to Aamin about your launch."]]
+  }
+}

@@ -2,4 +2,51 @@ User-agent: *
 Allow: /
 Disallow: /source/
 Disallow: /scripts/
+
+# Search and AI answer engines are welcome to read and cite this site.
+User-agent: GPTBot
+Allow: /
+Disallow: /source/
+Disallow: /scripts/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /source/
+Disallow: /scripts/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /source/
+Disallow: /scripts/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /source/
+Disallow: /scripts/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /source/
+Disallow: /scripts/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /source/
+Disallow: /scripts/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /source/
+Disallow: /scripts/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /source/
+Disallow: /scripts/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /source/
+Disallow: /scripts/
+
 Sitemap: https://www.ascovita.com/sitemap.xml
