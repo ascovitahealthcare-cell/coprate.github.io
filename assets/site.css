@@ -599,9 +599,6 @@ main[data-page="/contact"] .btn{overflow-wrap:anywhere}
 @media(min-width:1181px){.nav-cta{display:inline-flex}}
 @media(max-width:940px){.nav-links.open .nav-mobile-cta{display:block!important;background:var(--green);color:#fff!important;border-radius:14px;text-align:center;font-weight:600;margin-top:6px}}
 .hero-reply{margin-top:14px;font-size:13px;color:#4d5a50}.hero-reply a{color:var(--green-d);font-weight:600;text-decoration:underline;text-underline-offset:3px}
-.contact-widget>summary.btn{background:var(--green);color:#fff;box-shadow:0 12px 28px #1c562040}
-.contact-widget>summary .chat-dot{background:#b9f0bc}
-.contact-widget>summary.btn:hover{background:var(--green-d)}
 .glance-section{padding-block:clamp(56px,7vw,96px)}
 .glance-panel{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start}
 .glance-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0}
@@ -627,7 +624,7 @@ main[data-page="/contact"] .btn{overflow-wrap:anywhere}
  .mobile-cta{display:grid;grid-template-columns:1.4fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:96;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#e8ede6f2;border-top:1px solid #cfd8c6;box-shadow:0 -8px 24px #17211a14}
  .mobile-cta .btn{display:flex;justify-content:center;font-size:14px;padding:13px 12px;margin:0}
  .mobile-cta .btn.wa{background:#1f8a4c;color:#fff}
- .contact-widget{display:none}
+ .contact-widget{bottom:calc(84px + env(safe-area-inset-bottom))}
  body{padding-bottom:76px}
 }
 @media(prefers-reduced-motion:reduce){.related-card{transition:none}}
